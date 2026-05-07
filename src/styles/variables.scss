@@ -1,0 +1,127 @@
+@font-face {
+  font-family: 'Fraunces';
+  src: url('https://fonts.gstatic.com/s/fraunces/v31/6NUh8FyLNQOQZAnv9bYEvDiIdE9Ea92uemAk_WBq8U_9v0c2Wa0K7iN7hzFUPJH58nib1603gg7S2nfgRYIctxqTDj8.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 100 900;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+#app {
+  height: 100%;
+  font-family: 'Nunito', sans-serif;
+  background: #FFFBF7;
+  color: #2F2918;
+  -webkit-font-smoothing: antialiased;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #E8E1D5;
+  border-radius: 9999px;
+}
+
+$cream: #FFFBF7;
+$linen: #FBF0E0;
+$sage: #AFBBA7;
+$bronze: #8E7436;
+$cognac: #7F4D39;
+$espresso: #2F2918;
+$caramel: #D4B48A;
+$moss: #6E7E66;
+$amberGold: #BFA05A;
+$oxblood: #5C3023;
+$warmWhite: #F7F3EE;
+$stone: #E8E1D5;
+$pebble: #B8AFA2;
+$sageDark: #7A7066;
+$successBg: #D8E8CC;
+$success: #5A7A3A;
+$warningBg: #F5E4B8;
+$warning: #C28A1A;
+$errorBg: #F0D5CE;
+$error: #A03428;
+$infoBg: #D5E4E5;
+$info: #3D6E70;
+
+:export {
+  cream: $cream;
+  linen: $linen;
+  sage: $sage;
+  bronze: $bronze;
+  cognac: $cognac;
+  espresso: $espresso;
+  caramel: $caramel;
+  moss: $moss;
+  amberGold: $amberGold;
+  oxblood: $oxblood;
+  warmWhite: $warmWhite;
+  stone: $stone;
+  pebble: $pebble;
+  sageDark: $sageDark;
+  successBg: $successBg;
+  success: $success;
+  warningBg: $warningBg;
+  warning: $warning;
+  errorBg: $errorBg;
+  error: $error;
+  infoBg: $infoBg;
+  info: $info;
+}
+
+
+
+// 产品名称图标
+.letter-badge {
+  width: 50px;
+  height: 50px;
+  border-radius: 8px;
+  background-color: #b6c2af;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  font-weight: 600;
+  text-transform: uppercase;
+  box-shadow: 0 4rpx 12rpx rgba(0, 0, 0, 0.08);
+}
+
+
+
+
+
+/* 底部按钮 */
+.btn-wrap {
+  padding: 0 15px 8px; // converted from 30rpx 16rpx
+  background: transparent;
+}
+
+.save-btn {
+  width: 300px;
+  margin: 10px auto;
+  height: 40px; // converted from 96rpx
+  background-color: #AAB6A2;
+  border: 2px solid #9A9E93; // converted from 2rpx
+  /* 对应截图按钮的微小描边 */
+  border-radius: 24px; // converted from 48rpx
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #FFFFFF;
+  font-size: 16px; // converted from 32rpx
+  font-weight: 600;
+}
